@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [0.3.0] - 2026-12-23
+
+### 发布
+
+- npm: `dsh-view-manager@0.3.0`
+- GitHub: https://github.com/runcat-tommy/dsh-view-manager
+
+### 变更
+
+- **适配 DeepSeek Harness 0.3**：新增 `engines.dsh: ^0.3.0-rc.4`，四个客户端宿主 peer 更新到 0.3 线；不再声明兼容 0.1.x / 0.2.x。
+- **适配会话标签新结构**：改用 DSH 0.3 的 `[data-conversation-tabs]` 容器、按标签文本匹配注册项，兼容隐藏后的标签数量不等于注册数量，并处理新的「更多会话视图」溢出菜单。仍通过公开的 `conversation.view` 注册表读取视图清单，只有宿主没有提供筛选/排序扩展点的部分继续做局部 DOM 表现层修正。
+
 ## [0.2.2] - 2026-10-16
 
 ### 🔧 修复

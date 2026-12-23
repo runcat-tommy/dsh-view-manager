@@ -1,5 +1,7 @@
 # dsh-view-manager
 
+> 兼容性：0.3.0 适配 DeepSeek Harness **0.3.0-rc.4 或更新版本**（`engines.dsh: ^0.3.0-rc.4`）；不再声明兼容 0.1.x / 0.2.x。
+
 Manage the **view tabs** in the DeepSeek Harness Web GUI session header — the
 tabs contributed through the `conversation.view` slot (e.g. **对话 / Chat**,
 **轨迹 / Trajectory**, and any future view plugins).

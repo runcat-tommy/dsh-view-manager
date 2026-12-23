@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [0.3.0] - 2026-12-23
+
+### Release
+
+- npm: `dsh-view-manager@0.3.0`
+- GitHub: https://github.com/runcat-tommy/dsh-view-manager
+
+### Changed
+
+- **DeepSeek Harness 0.3 support**: added `engines.dsh: ^0.3.0-rc.4`, moved the four client host peers to the 0.3 line, and dropped the 0.1.x / 0.2.x claims.
+- **Session tabs adaptation**: use the DSH 0.3 `[data-conversation-tabs]` container, match registrations by tab text instead of assuming every tab is visible, and cover the new More Views overflow menu. The public `conversation.view` registry remains the source of truth; DOM presentation adjustments stay limited to the missing filter/reorder extension points.
+
 ## [0.2.2] - 2026-10-16
 
 ### 🔧 Fixed

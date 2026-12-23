@@ -5,7 +5,7 @@
     "type": "git",
     "url": "https://github.com/runcat-tommy/dsh-view-manager"
   },
-  "version": "0.2.2",
+  "version": "0.3.0",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -49,10 +49,13 @@
     "plugin"
   ],
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-locale": "^0.1.0-rc.6 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-runtime": "^0.1.0-rc.6 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-conversation": "^0.1.0-rc.6 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.1.0-rc.6 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-client-locale": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-runtime": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-conversation": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-slots": "^0.3.0-rc.4"
   }
 }
